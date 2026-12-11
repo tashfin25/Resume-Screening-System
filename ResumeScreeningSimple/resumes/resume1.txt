@@ -1,0 +1,13 @@
+
+Name: Rahul Sharma
+Email: rahul@gmail.com
+
+Education: BCA
+
+Skills:
+Java
+JDBC
+MySQL
+HTML
+CSS
+OOP

@@ -1,0 +1,10 @@
+Name: Aman Khan
+Email: aman@gmail.com
+
+Education: BCA
+
+Skills:
+Python
+MySQL
+C++
+Data Structures

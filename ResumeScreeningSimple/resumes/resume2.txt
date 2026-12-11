@@ -1,0 +1,11 @@
+Name: Priya Patel
+Email: priya@gmail.com
+
+Education: BSc Computer Science
+
+Skills:
+Java
+Python
+HTML
+CSS
+JavaScript
